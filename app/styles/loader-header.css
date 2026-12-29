@@ -470,12 +470,12 @@
 .mobile-menu__link {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
-  padding: clamp(0.62rem, 1.6vh, 1.05rem) 0;
+  gap: 0.75rem;
+  padding: clamp(0.72rem, 1.7vh, 1rem) 0;
   border-bottom: 1px solid rgba(247, 239, 224, 0.1);
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 6.2vh, 3.3rem);
-  line-height: 1;
+  font-size: clamp(1.5rem, min(6.2vw, 5vh), 2rem);
+  line-height: 1.05;
   text-decoration: none;
   color: var(--cream-100);
   transition:
@@ -488,8 +488,9 @@
 }
 
 .mobile-menu__link > svg {
-  width: 1.35rem;
-  height: 1.35rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: none;
   color: var(--gold-300);
   opacity: 0.7;
   transition: transform 0.45s var(--ease-out);
@@ -506,10 +507,10 @@
 }
 
 .mobile-menu__num {
-  width: 1.8rem;
+  width: 1.55rem;
   flex: none;
   font-family: var(--font-sans);
-  font-size: 0.6rem;
+  font-size: 0.56rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   color: rgba(241, 199, 127, 0.7);

@@ -30,7 +30,7 @@ export default function Visit() {
         <div className="visit__copy">
           <Reveal>
             <p className="eyebrow eyebrow--light">
-              <span className="eyebrow__num">06</span>
+              <span className="eyebrow__num">07</span>
               <span className="eyebrow__line" />
               <span>Say hello</span>
             </p>

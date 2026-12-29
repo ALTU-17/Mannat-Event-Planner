@@ -337,6 +337,352 @@
   color: var(--gold-300);
 }
 
+/* ---------- Founder ---------- */
+
+.founder {
+  isolation: isolate;
+}
+
+.founder__bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.founder__bg::before {
+  content: "";
+  position: absolute;
+  top: -18%;
+  right: -8%;
+  width: 58vw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(241, 199, 127, 0.17), transparent 62%);
+  filter: blur(30px);
+}
+
+.founder__bg-word {
+  position: absolute;
+  top: 52%;
+  left: -0.05em;
+  transform: translateY(-50%);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(11rem, 26vw, 26rem);
+  line-height: 0.8;
+  white-space: nowrap;
+  color: rgba(241, 199, 127, 0.045);
+}
+
+.founder__bg-arc {
+  position: absolute;
+  top: -180px;
+  right: -170px;
+  width: min(48vw, 620px);
+  aspect-ratio: 1;
+  color: rgba(241, 199, 127, 0.17);
+  animation: spin 160s linear infinite;
+}
+
+.founder .container {
+  position: relative;
+  z-index: 1;
+}
+
+.founder__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 7rem);
+}
+
+.founder__visual {
+  position: relative;
+  padding: 1rem 1.9rem 2rem 0.8rem;
+}
+
+.founder__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  margin: 0;
+  border-radius: 30px;
+  overflow: hidden;
+  background: var(--green-800);
+  box-shadow:
+    0 0 0 1px rgba(241, 199, 127, 0.32),
+    0 46px 80px -42px rgba(0, 0, 0, 0.9);
+}
+
+.founder__frame::after {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  z-index: 3;
+  border: 1px solid rgba(248, 223, 174, 0.48);
+  border-radius: 20px;
+  pointer-events: none;
+}
+
+.founder__img {
+  object-fit: cover;
+  object-position: center 46%;
+  transition: transform 1.2s var(--ease-out);
+}
+
+.founder__visual:hover .founder__img {
+  transform: scale(1.035);
+}
+
+.founder__tint {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, transparent 58%, rgba(8, 24, 17, 0.5) 100%);
+  pointer-events: none;
+}
+
+.founder__plate {
+  position: absolute;
+  right: 0;
+  bottom: 0.55rem;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.08rem;
+  width: clamp(92px, 9vw, 116px);
+  aspect-ratio: 1;
+  padding: 0.5rem;
+  border-radius: 24px;
+  text-align: center;
+  background: linear-gradient(140deg, var(--gold-200), var(--gold-400));
+  color: var(--wine-900);
+  box-shadow:
+    0 24px 46px -22px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transform: rotate(4deg);
+}
+
+.founder__plate-label,
+.founder__plate-city {
+  font-size: 0.48rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.founder__plate-year {
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  line-height: 1;
+}
+
+.founder__spark {
+  position: absolute;
+  color: var(--gold-300);
+  opacity: 0.9;
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.founder__spark--a {
+  top: 0;
+  right: 1.2rem;
+  width: 26px;
+  height: 26px;
+}
+
+.founder__spark--b {
+  left: -0.4rem;
+  bottom: 26%;
+  width: 16px;
+  height: 16px;
+  animation-delay: 1.4s;
+}
+
+.founder__eyebrow {
+  margin-bottom: 1.2rem;
+}
+
+.founder__role {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid rgba(241, 199, 127, 0.3);
+  border-radius: 999px;
+  background: rgba(241, 199, 127, 0.07);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-200);
+}
+
+.founder__role::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--gold-300);
+  box-shadow: 0 0 0 4px rgba(241, 199, 127, 0.14);
+}
+
+.founder__name {
+  margin-bottom: 1.4rem;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(3.2rem, 6.4vw, 6.4rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  color: var(--cream-50);
+}
+
+.founder__name em {
+  font-style: italic;
+  color: var(--gold-300);
+}
+
+.founder__lead {
+  max-width: 35rem;
+  margin-bottom: 1.4rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.1vw, 1.8rem);
+  line-height: 1.36;
+  text-wrap: balance;
+  color: var(--cream-50);
+}
+
+.founder__lead em {
+  font-style: italic;
+  color: var(--gold-300);
+}
+
+.founder__body {
+  max-width: 40rem;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  line-height: 1.9;
+  color: rgba(247, 239, 224, 0.72);
+}
+
+.founder__sign {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line-light);
+}
+
+.founder__sign-name {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--gold-200);
+}
+
+.founder__sign-role {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: rgba(247, 239, 224, 0.55);
+}
+
+/* ---------- Founder responsive ---------- */
+
+@media (max-width: 1000px) {
+  .founder__grid {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .founder__grid {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+  }
+
+  .founder__visual {
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+    padding: 0.8rem 1.6rem 1.8rem 0.6rem;
+  }
+
+  .founder__content {
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 560px) {
+  .founder__visual {
+    padding: 0.5rem 1.2rem 1.4rem 0.2rem;
+  }
+
+  .founder__frame {
+    border-radius: 22px;
+  }
+
+  .founder__frame::after {
+    inset: 10px;
+    border-radius: 15px;
+  }
+
+  .founder__plate {
+    bottom: 0.35rem;
+    border-radius: 20px;
+  }
+
+  .founder__spark--a {
+    top: -0.2rem;
+    right: 0.7rem;
+    width: 20px;
+    height: 20px;
+  }
+
+  .founder__spark--b {
+    display: none;
+  }
+
+  .founder__role {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.55rem;
+    letter-spacing: 0.16em;
+  }
+
+  .founder__name {
+    font-size: clamp(2.9rem, 13vw, 4rem);
+  }
+
+  .founder__lead {
+    font-size: 1.3rem;
+  }
+
+  .founder__body {
+    font-size: 0.95rem;
+    line-height: 1.82;
+  }
+
+  .founder__sign-name {
+    font-size: 1.75rem;
+  }
+
+  .founder__sign-role {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+  }
+}
+
 /* ---------- Services ---------- */
 
 .services {

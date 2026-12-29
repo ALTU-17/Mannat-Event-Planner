@@ -16,8 +16,8 @@ const MENU = [
       { name: "Dahi Puri Chaat", desc: "Crisp puris, chilled yogurt, tangy chutneys and a shower of sev.", tag: "House favourite" },
       { name: "Paneer Tikka", desc: "Charred cottage cheese, smoked spices and a mint drizzle." },
       { name: "Hara Bhara Kebab", desc: "Spinach, green peas and cashew, pan-seared to a golden crust." },
-      { name: "Tandoori Mushroom", desc: "Juicy mushrooms in a herby mint marinade, finished in the tandoor." },
-      { name: "Samosa Chaat", desc: "Crushed samosas, warm chole, yogurt, tamarind and fine sev." },
+      { name: "Tandoori Chicken", desc: "Juicy chicken in a herby mint marinade, finished in the tandoor." },
+      { name: "Chicken & Fish Cutlet", desc: "Crisp golden chicken and fish cutlets, served hot with mint chutney." },
     ],
   },
   {
@@ -37,9 +37,10 @@ const MENU = [
     label: "Main Course",
     kicker: "The heart of the feast",
     items: [
-      { name: "Dum Biryani", desc: "Long-grain rice, saffron, fried onions and aromatic spices, sealed and slow-cooked.", tag: "Signature" },
-      { name: "Shahi Paneer", desc: "Silky tomato-cashew gravy with soft paneer and a touch of cream." },
-      { name: "Dal Makhani", desc: "Black lentils simmered overnight with butter and a smoky finish." },
+      { name: "Hyderabadi Biryani", desc: "Long-grain rice, saffron, fried onions and aromatic spices, sealed and slow-cooked.", tag: "Signature" },
+      { name: "Authentic Naan Khaliya", desc: "Rich, slow-cooked curry with aromatic spices, served with soft naan." },
+      { name: "Chicken Lapeta", desc: "Chicken slow-cooked in a thick, spiced onion-tomato masala with a smoky finish." },
+      { name: "Green Chicken Gravy", desc: "Tender chicken simmered in a vibrant coriander-mint gravy with gentle spices." },
       { name: "Malvani Curry", desc: "Coconut, kokum and coastal spices for a rich, tangy curry." },
       { name: "Assorted Indian Breads", desc: "Butter roti, garlic naan and laccha paratha, hot from the tandoor." },
     ],
@@ -51,9 +52,9 @@ const MENU = [
     items: [
       { name: "Gulab Jamun", desc: "Warm, soft and soaked in rose-scented syrup." },
       { name: "Jalebi & Rabri", desc: "Crisp golden spirals with saffron rabri and pistachio.", tag: "Crowd pleaser" },
-      { name: "Kesar Phirni", desc: "Chilled rice pudding with saffron, cardamom and slivered almonds." },
-      { name: "Celebration Cake", desc: "Made to your theme and flavour — from classic black forest to rasmalai." },
-      { name: "Ice Cream Station", desc: "Scoops, sauces and toppings, scooped live for the young and young-at-heart." },
+      { name: "Khubani Ka Meetha", desc: "Slow-cooked apricots in a rich, glossy syrup, served chilled with cream." },
+      { name: "Double Ka Meetha", desc: "Soft fried bread soaked in saffron milk, layered with khoya and dry fruits." },
+      { name: "Shahi Tukda", desc: "Crisp golden bread topped with chilled rabri, saffron and pistachios." },
     ],
   },
 ];

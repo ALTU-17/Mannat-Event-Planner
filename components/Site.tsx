@@ -6,10 +6,12 @@ import Header from "./Header";
 import Hero from "./Hero";
 import Ticker from "./Ticker";
 import About from "./About";
+import Founder from "./Founder";
 import Services from "./Services";
 import Method from "./Method";
 import MenuSection from "./MenuSection";
 import Gallery from "./Gallery";
+import EventMoments from "./EventMoments";
 import Visit from "./Visit";
 import Footer from "./Footer";
 import CursorGlow from "./CursorGlow";
@@ -56,6 +58,8 @@ export default function Site() {
         <Method />
         <MenuSection />
         <Gallery />
+        <EventMoments />
+        <Founder />
         <Visit />
       </main>
 
