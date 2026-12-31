@@ -5,14 +5,25 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Reveal from "./ui/Reveal";
 import { ArrowUpRight, Sparkle } from "./ui/Icons";
+import { SITE } from "@/lib/site";
 
 const SERVICES = [
   {
+    id: "catering",
+    title: "Catering & Live Counters",
+    caption: "All parties & events catering",
+    description:
+      `Our kitchen leads every celebration. Choose from our full starters, biryani, gravy, bread, chaat and sweet menu — cooked fresh and served warm. Minimum ${SITE.minGuests} guests for Mannat Catering.`,
+    tags: [`Minimum ${SITE.minGuests} guests`, "Full veg & non-veg menu", "Live counters on request"],
+    image: "/images/live-counter.webp",
+    alt: "A chef tossing a flaming pan of kebabs at a live catering counter",
+  },
+  {
     id: "weddings",
     title: "Weddings & Sangeet",
-    caption: "Haldi to vidaai, beautifully handled",
+    caption: "Haldi to vidaai, every meal handled",
     description:
-      "From the haldi and mehendi to the sangeet and the vidaai, we plan every ritual with care and a clear timeline. You focus on the moments; we keep the whole day moving.",
+      "From the haldi and mehendi to the sangeet and the vidaai, we cook and serve every meal with care. Our team plans the food timeline so the whole day moves smoothly.",
     tags: ["Haldi & Mehendi", "Sangeet", "Wedding day"],
     image: "/images/hero-wedding.webp",
     alt: "A candlelit wedding mandap with marigold garlands and hanging lights",
@@ -22,38 +33,28 @@ const SERVICES = [
     title: "Birthdays & Milestones",
     caption: "Cakes, candles and all your people",
     description:
-      "First birthdays, sweet sixteens, big thirtieths and anniversaries. We design parties with your kind of cake, colours and music — then take care of every detail.",
-    tags: ["Theme décor", "Cakes & desserts", "Family parties"],
+      "First birthdays, sweet sixteens, big thirtieths and anniversaries. We cook a spread your guests will remember, with party favourites, desserts and warm service.",
+    tags: ["Family parties", "Starters & sweets", "Dessert table"],
     image: "/images/birthday-soiree.webp",
     alt: "A birthday dessert table with a pistachio cake, macarons, roses and candles",
   },
   {
-    id: "catering",
-    title: "Catering & Live Counters",
-    caption: "All parties & events catering",
-    description:
-      "Multi-cuisine menus, generous portions and live counters that steal the show. From chaat and tandoor to pasta, mocktails and desserts, we cook fresh and serve with warmth.",
-    tags: ["All parties & events", "Live counters", "Food & drink supply"],
-    image: "/images/live-counter.webp",
-    alt: "A chef tossing a flaming pan of kebabs at a live catering counter",
-  },
-  {
     id: "decor",
-    title: "Décor & Styling",
+    title: "Décor & Table Styling",
     caption: "Every corner, styled with intention",
     description:
-      "Florals, drapes, lighting and tablescapes that match your story and your palette. Tell us the mood — marigold-bright, midnight-royal or soft and minimal — and we build it.",
-    tags: ["Florals & drapes", "Lighting", "Tablescapes"],
+      "Florals, drapes, lighting and tablescapes that match your story and your palette. We style the food tables and counters so the spread looks as good as it tastes.",
+    tags: ["Florals & drapes", "Food table styling", "Lighting"],
     image: "/images/haldi-mehendi.webp",
     alt: "A haldi and mehendi setup with marigold curtains and emerald drapes",
   },
   {
     id: "venue",
-    title: "Venue & Special Events",
+    title: "Event Support & Venue",
     caption: "The right space, the right flow",
     description:
-      "Need help finding a venue or planning a corporate soirée, engagement or farewell? We help you choose the right space and manage layouts, vendors and timings on the day.",
-    tags: ["Venue support", "Corporate & private", "On-day management"],
+      "Need help finding a venue or planning a corporate soirée, engagement or farewell? We support the planning around your catering — layouts, vendors and timings on the day.",
+    tags: ["Venue support", "Corporate & private", "On-day support"],
     image: "/images/tablescape.webp",
     alt: "A long reception table with burgundy and marigold flowers under warm string lights",
   },
@@ -77,19 +78,19 @@ export default function Services() {
               <p className="eyebrow eyebrow--light">
                 <span className="eyebrow__num">02</span>
                 <span className="eyebrow__line" />
-                <span>What we curate</span>
+                <span>What we serve</span>
               </p>
             </Reveal>
             <Reveal delay={0.06}>
               <h2 id="services-title" className="section-title section-title--light">
-                One team. <em>Every detail.</em>
+                Catering first. <em>All else handled.</em>
               </h2>
             </Reveal>
           </div>
           <Reveal delay={0.12} className="section-head__side-wrap">
             <p className="section-head__side">
-              However you celebrate, we bring the whole picture together — the plan, the plate, the
-              petals and the people.
+              Catering is our craft. From the menu to the serving team, we look after the food
+              while you enjoy the function with your people.
             </p>
           </Reveal>
         </div>

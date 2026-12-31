@@ -1,13 +1,13 @@
 import { Sparkle } from "./ui/Icons";
 
 const ITEMS = [
-  "Weddings",
-  "Sangeet & Haldi",
-  "Birthdays",
-  "Live Counters",
   "Catering",
-  "Décor & Florals",
-  "Venue Styling",
+  "Starters",
+  "Biryani & Mandi",
+  "Main Course",
+  "Sweets",
+  "Weddings",
+  "Birthdays",
   "Special Events",
 ];
 

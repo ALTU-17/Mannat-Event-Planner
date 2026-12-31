@@ -93,7 +93,7 @@ export default function Header({ ready }: HeaderProps) {
               href={SITE.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Mannat Event Planner on Instagram (opens in a new tab)"
+              aria-label="Mannat Event & Catering on Instagram (opens in a new tab)"
             >
               <InstagramIcon />
             </a>
@@ -102,13 +102,13 @@ export default function Header({ ready }: HeaderProps) {
               href={SITE.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Chat with Mannat Event Planner on WhatsApp at ${SITE.phone} (opens in a new tab)`}
+              aria-label={`Chat with Mannat Event & Catering on WhatsApp at ${SITE.phone} (opens in a new tab)`}
               title={`WhatsApp ${SITE.phone}`}
             >
               <WhatsAppIcon />
             </a>
             <a href="#visit" className="btn btn--gold btn--small site-header__cta">
-              <span>Plan your event</span>
+              <span>Get a quote</span>
               <ArrowUpRight />
             </a>
             <button
@@ -198,7 +198,9 @@ export default function Header({ ready }: HeaderProps) {
                 </a>
               </div>
               <p>{SITE.addressShort}</p>
-              <p className="mobile-menu__hours">Open all 7 days · {SITE.hours}</p>
+              <p className="mobile-menu__hours">
+                {SITE.hoursShort} · Closed {SITE.closedDay}
+              </p>
             </motion.div>
           </motion.div>
         )}

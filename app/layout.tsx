@@ -7,6 +7,7 @@ import "./styles/about-services.css";
 import "./styles/method-menu.css";
 import "./styles/gallery.css";
 import "./styles/visit-footer.css";
+import "./styles/reviews.css";
 
 const instrument = Instrument_Serif({
   subsets: ["latin"],
@@ -23,33 +24,33 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Mannat Event Planner | Event Planning & Catering in Aurangabad",
+  title: "Mannat Event & Catering | Catering & Events in Aurangabad",
   description:
-    "Mannat Event Planner is a premier event planning and catering service in Chhatrapati Sambhajinagar (Aurangabad). All parties and events catering — weddings, birthdays, décor, live counters and special events. Making every occasion memorable.",
+    "Mannat Event & Catering is a catering-first service in Aurangabad, Maharashtra. All parties and events catering — full starters, biryani, gravies, breads, chutneys and sweets menu. Minimum 100 guests. Open Monday to Saturday, closed on Friday.",
   keywords: [
-    "Mannat Event Planner",
-    "event planner Aurangabad",
+    "Mannat Event & Catering",
+    "Mannat Catering Aurangabad",
     "catering Aurangabad",
-    "wedding planner Chhatrapati Sambhajinagar",
-    "birthday party planner Aurangabad",
-    "live counters",
+    "wedding catering Aurangabad",
+    "party catering Aurangabad",
+    "biryani catering Aurangabad",
     "event catering Maharashtra",
   ],
-  authors: [{ name: "Mannat Event Planner" }],
-  creator: "Mannat Event Planner",
+  authors: [{ name: "Mannat Event & Catering" }],
+  creator: "Mannat Event & Catering",
   openGraph: {
-    title: "Mannat Event Planner | Making Every Occasion Memorable",
+    title: "Mannat Event & Catering | Making Every Occasion Memorable",
     description:
-      "All parties & events catering, weddings, birthdays and special events in Chhatrapati Sambhajinagar, Maharashtra. Planning, catering, décor and venue support by Mannat Event Planner.",
+      "All parties & events catering in Aurangabad, Maharashtra. Full menu of starters, biryani, gravies, breads, chutneys and sweets. Minimum 100 guests. Closed on Friday.",
     type: "website",
     locale: "en_IN",
-    siteName: "Mannat Event Planner",
+    siteName: "Mannat Event & Catering",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mannat Event Planner | Making Every Occasion Memorable",
+    title: "Mannat Event & Catering | Making Every Occasion Memorable",
     description:
-      "All parties & events catering, weddings, birthdays and special events in Chhatrapati Sambhajinagar, Maharashtra.",
+      "All parties & events catering in Aurangabad, Maharashtra. Minimum 100 guests. Closed on Friday.",
   },
   robots: { index: true, follow: true },
 };

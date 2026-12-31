@@ -4,13 +4,14 @@ import Image from "next/image";
 import Reveal from "./ui/Reveal";
 import RotatingBadge from "./ui/RotatingBadge";
 import { Sparkle } from "./ui/Icons";
+import { SITE } from "@/lib/site";
 import { TextReveal } from "./unlumen-ui/primitives/text-reveal";
 
 const PILLARS = [
-  "End-to-end planning",
   "Multi-cuisine catering",
-  "Décor & floral styling",
-  "Venue selection & support",
+  "Veg & non-veg full menu",
+  "Live counters & service",
+  "Event support on request",
 ];
 
 export default function About() {
@@ -84,7 +85,7 @@ export default function About() {
             <TextReveal
               as="p"
               className="about__lead"
-              text="At Mannat Event Planner, every occasion is transformed into a spectacular affair. As a premier event planning service and caterer, we specialize in bringing your vision to life with seamless execution and meticulous attention to detail."
+              text="At Mannat Event & Catering, food is the heart of every celebration. As a catering-first service in Aurangabad, we cook fresh, set the table and serve every dish with warmth and care."
               staggerDelay={0.014}
               duration={0.55}
               threshold={0.2}
@@ -93,10 +94,11 @@ export default function About() {
 
           <Reveal delay={0.14}>
             <p className="about__body">
-              From exquisite catering and food and drink supply to venue selection and sophisticated
-              decoration, our team handles every element with professionalism. Launched in 2025, we
-              are dedicated to creating unforgettable memories and exceptional experiences for all
-              types of events in Chhatrapati Sambhajinagar, Maharashtra.
+              From starters and biryani to slow-cooked gravies, tandoori breads, chutneys and
+              sweets, our kitchen builds the menu around your guests, your occasion and your
+              budget. Launched in 2025, Mannat Catering serves gatherings of {SITE.minGuests}{" "}
+              guests or more across Aurangabad, Maharashtra. We also help with venue, décor and
+              event support when you need it.
             </p>
           </Reveal>
 
@@ -114,7 +116,7 @@ export default function About() {
           <Reveal delay={0.22}>
             <div className="about__sign">
               <span className="about__sign-name">Mannat</span>
-              <span className="about__sign-role">Event Planner &amp; Caterer · Since 2025</span>
+              <span className="about__sign-role">Catering &amp; Events · Since 2025</span>
             </div>
           </Reveal>
         </div>
@@ -128,7 +130,7 @@ export default function About() {
               “A <em>mannat</em> is a heartfelt wish. Ours is simple — that every guest leaves full,
               happy and already planning the next celebration.”
             </blockquote>
-            <figcaption>From Mannat Event Planner</figcaption>
+            <figcaption>From Mannat Event &amp; Catering</figcaption>
           </figure>
         </Reveal>
       </div>

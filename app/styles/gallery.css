@@ -2,6 +2,101 @@
    Gallery, curtains.js planes & lightbox
    ========================================================= */
 
+/* =========================================================
+   Team banner — full-width photo below the menu
+   ========================================================= */
+
+.team-banner {
+  position: relative;
+  background:
+    radial-gradient(70% 100% at 50% 0%, rgba(174, 77, 32, 0.16), transparent 65%),
+    linear-gradient(160deg, #260c12 0%, #1b080c 55%, #130508 100%);
+  color: var(--cream-100);
+  overflow: clip;
+}
+
+.team-banner__card {
+  width: 100%;
+  background: #17070b;
+}
+
+.team-banner__photo {
+  display: block;
+  width: 100%;
+}
+
+.team-banner__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.team-banner__bar {
+  padding-block: clamp(1.6rem, 3vw, 2.6rem);
+  border-top: 1px solid rgba(241, 199, 127, 0.18);
+  background:
+    radial-gradient(90% 160% at 85% 0%, rgba(174, 77, 32, 0.18), transparent 60%),
+    linear-gradient(160deg, #17070b, #110508);
+}
+
+.team-banner__bar-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+}
+
+.team-banner .eyebrow {
+  margin-bottom: 0.7rem;
+}
+
+.team-banner__title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 4.6vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--cream-50);
+  text-wrap: balance;
+}
+
+.team-banner__title em {
+  font-style: italic;
+  color: var(--gold-300);
+}
+
+.team-banner__text {
+  max-width: 30rem;
+  padding-bottom: 0.35rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: rgba(247, 239, 224, 0.68);
+}
+
+@media (min-width: 901px) {
+  .team-banner {
+    padding-block: clamp(1.8rem, 3vw, 2.8rem);
+  }
+
+  .team-banner__card {
+    width: min(calc(100% - 4rem), 1000px);
+    margin-inline: auto;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 1px solid rgba(241, 199, 127, 0.26);
+    box-shadow:
+      0 46px 90px -46px rgba(0, 0, 0, 0.95),
+      0 0 70px -30px rgba(241, 199, 127, 0.3);
+  }
+}
+
+@media (max-width: 820px) {
+  .team-banner__bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 .gallery {
   background: radial-gradient(90% 70% at 80% 10%, #fcf6ec 0%, var(--cream-100) 45%, #efe3cf 100%);
   color: var(--ink);
@@ -548,6 +643,114 @@
 
 .event-moments .section-head {
   margin-bottom: clamp(2rem, 4vw, 3.4rem);
+}
+
+.event-moments__video-wrap {
+  position: relative;
+  z-index: 1;
+  margin-bottom: clamp(1.8rem, 3.5vw, 2.6rem);
+}
+
+.event-moments__video {
+  width: min(100%, 960px);
+  border: 1px solid rgba(241, 199, 127, 0.2);
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(247, 239, 224, 0.04);
+  box-shadow: 0 34px 60px -36px rgba(0, 0, 0, 0.85);
+}
+
+.event-moments__video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #0d0306;
+}
+
+.event-moments__caption--video {
+  padding: 1.1rem 1.3rem 1.3rem;
+}
+
+.event-moments__reels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 300px));
+  gap: clamp(0.9rem, 2vw, 1.4rem);
+  margin-top: clamp(1.2rem, 2.4vw, 1.8rem);
+}
+
+.event-moments__reel {
+  min-width: 0;
+}
+
+.event-moments__reel video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border: 1px solid rgba(241, 199, 127, 0.2);
+  border-radius: 20px;
+  background: #0d0306;
+  box-shadow: 0 28px 50px -32px rgba(0, 0, 0, 0.85);
+}
+
+.event-moments__caption--reel {
+  padding: 0.95rem 0.2rem 0.1rem;
+}
+
+@media (min-width: 1024px) {
+  .event-moments__video-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 256fr) minmax(0, 81fr) minmax(0, 81fr);
+    align-items: start;
+    gap: clamp(1.1rem, 1.8vw, 1.6rem);
+  }
+
+  .event-moments__video {
+    width: 100%;
+  }
+
+  .event-moments__reels {
+    display: contents;
+  }
+
+  .event-moments__reel video {
+    border-radius: 24px;
+  }
+
+  .event-moments__caption--reel {
+    padding: 1.1rem 0.3rem 0.2rem;
+  }
+
+  .event-moments__caption--reel .event-moments__title {
+    font-size: clamp(1.25rem, 1.7vw, 1.6rem);
+  }
+}
+
+@media (max-width: 560px) {
+  .event-moments__reels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .event-moments__reel video {
+    border-radius: 16px;
+  }
+
+  .event-moments__caption--reel .event-moments__tag {
+    font-size: 0.5rem;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+  }
+
+  .event-moments__caption--reel .event-moments__title {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .event-moments__reels {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .event-moments__rail {

@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Reveal from "./ui/Reveal";
-import { Sparkle } from "./ui/Icons";
 
 type Moment = {
   src: string;
@@ -12,9 +11,50 @@ type Moment = {
   ratio?: string;
 };
 
-// Add real event photos here when they are ready, for example:
-// { src: "/images/events/wedding-1.webp", alt: "A wedding setup by Mannat", title: "Wedding evening", tag: "Wedding" },
-const MOMENTS: Moment[] = [];
+const MOMENTS: Moment[] = [
+  {
+    src: "/images/starter-spread.webp",
+    alt: "A long starter table with kebab platters, fruit carvings, salads and chutneys",
+    title: "Starters, laid out in full",
+    tag: "Starter table",
+    ratio: "3 / 4",
+  },
+  {
+    src: "/images/mutton-raan.webp",
+    alt: "A whole slow-roasted mutton raan served on a stand at a function",
+    title: "Whole Mutton, straight from the fire",
+    tag: "Signature",
+    ratio: "3 / 4",
+  },
+  {
+    src: "/images/starter-table.webp",
+    alt: "A starter table with kebab platters, chicken starters, a naan basket, curries and chutneys",
+    title: "The starter table",
+    tag: "Starters",
+    ratio: "4 / 5",
+  },
+  {
+    src: "/images/full-spread.webp",
+    alt: "An overhead view of a full catering spread with biryani, curries, sweets and breads",
+    title: "A full table, ready to serve",
+    tag: "Full spread",
+    ratio: "4 / 5",
+  },
+  {
+    src: "/images/starter-bowls.webp",
+    alt: "Rows of white serving bowls filled with chicken and other starters at a function",
+    title: "Starters ready for the line",
+    tag: "Starters",
+    ratio: "3 / 4",
+  },
+  {
+    src: "/images/team-briefing.webp",
+    alt: "Syed Sameer Ali briefing the Mannat service team in yellow caps at an outdoor function",
+    title: "Briefing before service",
+    tag: "Behind the scenes",
+    ratio: "1 / 1",
+  },
+];
 
 export default function EventMoments() {
   const hasMoments = MOMENTS.length > 0;
@@ -47,11 +87,67 @@ export default function EventMoments() {
           </div>
           <Reveal delay={0.12} className="section-head__side-wrap">
             <p className="section-head__side">
-              A rolling strip of photographs from the weddings, birthdays and special functions we
-              have brought to life. Our first set of event photos is coming soon.
+              Real photos and clips from the functions we cook for — starters on the table, live
+              counters, our team and full spreads served with warmth.
             </p>
           </Reveal>
         </div>
+
+        <Reveal delay={0.08} y={26} className="event-moments__video-wrap">
+          <div className="event-moments__video">
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster="/images/live-counter-poster.webp"
+              aria-label="Video of a Mannat live counter setup"
+            >
+              <source src="/videos/live-counter.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div className="event-moments__caption event-moments__caption--video">
+              <span className="event-moments__tag">Live counter</span>
+              <span className="event-moments__title">Our live counter, ready for service</span>
+            </div>
+          </div>
+
+          <div className="event-moments__reels">
+            <figure className="event-moments__reel">
+              <video
+                controls
+                playsInline
+                preload="metadata"
+                poster="/images/event-team-lineup-poster.webp"
+                aria-label="Video of the Mannat team lined up at an outdoor evening function"
+              >
+                <source src="/videos/event-team-lineup.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              <figcaption className="event-moments__caption event-moments__caption--reel">
+                <span className="event-moments__tag">Outdoor function</span>
+                <span className="event-moments__title">Team line-up at an evening event</span>
+              </figcaption>
+            </figure>
+
+            <figure className="event-moments__reel">
+              <video
+                controls
+                playsInline
+                loop
+                preload="metadata"
+                poster="/images/hall-team-briefing-poster.webp"
+                aria-label="Video of the Mannat service team briefing at a banquet hall"
+              >
+                <source src="/videos/hall-team-briefing.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+              <figcaption className="event-moments__caption event-moments__caption--reel">
+                <span className="event-moments__tag">Our team</span>
+                <span className="event-moments__title">Briefing at the banquet hall</span>
+              </figcaption>
+            </figure>
+          </div>
+        </Reveal>
 
         {hasMoments ? (
           <div className="event-moments__rail" aria-label="Real moments from our events">
@@ -75,24 +171,7 @@ export default function EventMoments() {
               ))}
             </ul>
           </div>
-        ) : (
-          <Reveal y={24} amount={0.15}>
-            <div className="event-moments__empty">
-              <span className="event-moments__empty-icon" aria-hidden="true">
-                <Sparkle />
-              </span>
-              <div className="event-moments__empty-copy">
-                <p className="event-moments__empty-title">The frames are on their way.</p>
-                <p className="event-moments__empty-text">
-                  Real photos from our celebrations will scroll here soon.
-                </p>
-              </div>
-              <span className="event-moments__empty-note" aria-hidden="true">
-                Photo diary · Coming soon
-              </span>
-            </div>
-          </Reveal>
-        )}
+        ) : null}
       </div>
     </section>
   );

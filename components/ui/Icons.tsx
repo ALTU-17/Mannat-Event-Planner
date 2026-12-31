@@ -115,6 +115,25 @@ export function ClockIcon(props: IconProps) {
   );
 }
 
+export function CodeIcon(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="m8 7-5 5 5 5" />
+      <path d="m16 7 5 5-5 5" />
+      <path d="m13.5 5-3 14" />
+    </Stroke>
+  );
+}
+
+export function MailIcon(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <rect x="3" y="5" width="18" height="14" rx="3" />
+      <path d="m4 7 8 6 8-6" />
+    </Stroke>
+  );
+}
+
 export function CloseIcon(props: IconProps) {
   return (
     <Stroke {...props}>
@@ -127,6 +146,14 @@ export function Sparkle(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
       <path d="M12 1.6c.55 5.75 4.65 9.85 10.4 10.4-5.75.55-9.85 4.65-10.4 10.4C11.45 16.65 7.35 12.55 1.6 12 7.35 11.45 11.45 7.35 12 1.6Z" />
+    </svg>
+  );
+}
+
+export function StarIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M12 2.4l2.95 6.03 6.65.93-4.82 4.66 1.16 6.62L12 17.5l-5.94 3.14 1.16-6.62L2.4 9.36l6.65-.93L12 2.4Z" />
     </svg>
   );
 }

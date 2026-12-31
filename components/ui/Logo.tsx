@@ -9,7 +9,7 @@ type LogoProps = {
 
 export default function Logo({ className, href = "#top", onClick }: LogoProps) {
   return (
-    <a className={cn("brand", className)} href={href} aria-label="Mannat Event Planner — back to top" onClick={onClick}>
+    <a className={cn("brand", className)} href={href} aria-label="Mannat Event & Catering — back to top" onClick={onClick}>
       <span className="brand__mark" aria-hidden="true">
         <Image
           src="/images/logo-mt.png"
@@ -22,7 +22,7 @@ export default function Logo({ className, href = "#top", onClick }: LogoProps) {
       </span>
       <span className="brand__text">
         <span className="brand__name">Mannat</span>
-        <span className="brand__sub">Event Planner</span>
+        <span className="brand__sub">Event &amp; Catering</span>
       </span>
     </a>
   );

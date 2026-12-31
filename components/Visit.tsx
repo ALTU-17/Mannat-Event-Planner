@@ -44,8 +44,9 @@ export default function Visit() {
 
           <Reveal delay={0.1}>
             <p className="visit__lede">
-              Tell us your date, your guest count and the feeling you want to create. We will help
-              with the rest — from the first menu tasting to the final farewell.
+              Tell us your date, guest count and menu choices. We will take care of the food and
+              service — from the first starter to the last sweet. Mannat Catering serves {" "}
+              {SITE.minGuests} guests or more.
             </p>
           </Reveal>
 
@@ -94,8 +95,8 @@ export default function Visit() {
               <span>Corporate soirées</span>
             </p>
             <p className="visit__dm-note">
-              <Sparkle /> WhatsApp or DM us with your date, venue and guest count — we will take it
-              from there.
+              <Sparkle /> WhatsApp or DM us with your date, venue and guest count — Mannat
+              Catering needs at least {SITE.minGuests} guests.
             </p>
           </Reveal>
         </div>
@@ -103,7 +104,7 @@ export default function Visit() {
         <Reveal className="visit__card-wrap" delay={0.12} y={38} amount={0.15}>
           <div className="visit-card">
             <div className="visit-card__top">
-              <span className="visit-card__kicker">Visit the studio</span>
+              <span className="visit-card__kicker">Visit the office</span>
               <span className="visit-card__monogram" aria-hidden="true">
                 <Image src="/images/logo-mt.png" alt="" width={234} height={227} sizes="48px" />
               </span>
@@ -119,7 +120,7 @@ export default function Visit() {
                 <PinIcon />
               </span>
               <span>
-                <strong>Mannat Event Planner</strong>
+                <strong>Mannat Event &amp; Catering</strong>
                 {SITE.address}
               </span>
               <ArrowUpRight className="visit-card__address-arrow" />
@@ -128,7 +129,7 @@ export default function Visit() {
             <a
               className="visit-card__contact"
               href={SITE.phoneHref}
-              aria-label={`Call Mannat Event Planner at ${SITE.phone}`}
+              aria-label={`Call Mannat Event & Catering at ${SITE.phone}`}
             >
               <span className="visit-card__icon">
                 <PhoneIcon />
@@ -148,7 +149,7 @@ export default function Visit() {
               </span>
               <span>
                 <strong>Hours</strong>
-                Open all 7 days
+                Closed on Friday
               </span>
             </div>
 
@@ -175,6 +176,61 @@ export default function Visit() {
 
           <div className="visit__card-tag" aria-hidden="true">
             <Sparkle /> Est. 2025 · Aurangabad
+          </div>
+        </Reveal>
+      </div>
+
+      <div className="container">
+        <Reveal className="visit-map" delay={0.08} y={28} amount={0.1}>
+          <div className="visit-map__head">
+            <p className="eyebrow eyebrow--light">
+              <PinIcon />
+              <span>Find us on Google Maps</span>
+            </p>
+            <a href={SITE.maps} target="_blank" rel="noopener noreferrer">
+              Open in Google Maps <ArrowUpRight />
+            </a>
+          </div>
+          <div className="visit-map__frame">
+            <div className="visit-map__canvas">
+              <iframe
+                src={SITE.mapEmbed}
+                title="Google Map showing the location of Mannat Event & Catering on Kat Kat Gate Rd, Aurangabad"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+              <span className="visit-map__vignette" aria-hidden="true" />
+            </div>
+
+            <div className="visit-map__spot" aria-hidden="true">
+              <span className="visit-map__spot-icon">
+                <PinIcon />
+              </span>
+              <span className="visit-map__spot-copy">
+                <span className="visit-map__spot-kicker">Mannat Event &amp; Catering</span>
+                <strong>Kat Kat Gate Rd, Yunus Colony</strong>
+                <span>Jaswantpura, Aurangabad · 431001</span>
+              </span>
+            </div>
+
+            <div className="visit-map__stamp" aria-hidden="true">
+              <svg className="visit-map__stamp-disc" viewBox="0 0 100 100">
+                <defs>
+                  <path
+                    id="visit-map-arc"
+                    d="M 50,50 m -35,0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"
+                  />
+                </defs>
+                <circle className="visit-map__stamp-ring" cx="50" cy="50" r="47" />
+                <text className="visit-map__stamp-text">
+                  <textPath href="#visit-map-arc" startOffset="0">
+                    AURANGABAD · MANNAT EVENT &amp; CATERING ·
+                  </textPath>
+                </text>
+              </svg>
+              <Sparkle />
+            </div>
           </div>
         </Reveal>
       </div>

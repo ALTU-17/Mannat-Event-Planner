@@ -76,7 +76,7 @@ export default function Preloader({ onReveal, onDone }: PreloaderProps) {
       className={`preloader ${leaving ? "is-leaving" : ""}`}
       role="status"
       aria-live="polite"
-      aria-label="Loading Mannat Event Planner"
+      aria-label="Loading Mannat Event & Catering"
     >
       <motion.div
         className="preloader__panel preloader__panel--top"
@@ -226,7 +226,7 @@ export default function Preloader({ onReveal, onDone }: PreloaderProps) {
               className="preloader__crest-img"
             />
           </motion.span>
-          <span className="preloader__eyebrow">Event Planner &amp; Catering · Aurangabad</span>
+          <span className="preloader__eyebrow">Event &amp; Catering · Aurangabad</span>
           <motion.span
             className="preloader__name"
             initial={{ opacity: 0, y: 22, letterSpacing: "0.12em" }}

@@ -10,9 +10,11 @@ import Founder from "./Founder";
 import Services from "./Services";
 import Method from "./Method";
 import MenuSection from "./MenuSection";
+import TeamBanner from "./TeamBanner";
 import Gallery from "./Gallery";
 import EventMoments from "./EventMoments";
 import Visit from "./Visit";
+import Reviews from "./Reviews";
 import Footer from "./Footer";
 import CursorGlow from "./CursorGlow";
 import ScrollProgress from "./ScrollProgress";
@@ -57,10 +59,12 @@ export default function Site() {
         <Services />
         <Method />
         <MenuSection />
+        <Founder />
+        <TeamBanner />
         <Gallery />
         <EventMoments />
-        <Founder />
         <Visit />
+        <Reviews />
       </main>
 
       <Footer />

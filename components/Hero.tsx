@@ -5,6 +5,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform, type Variants } from "framer-motion";
 import RotatingBadge from "./ui/RotatingBadge";
 import { ArrowDown, ArrowUpRight, Sparkle } from "./ui/Icons";
+import { SITE } from "@/lib/site";
 
 type HeroProps = {
   ready: boolean;
@@ -55,9 +56,9 @@ export default function Hero({ ready }: HeroProps) {
         <motion.div className="hero__copy" style={{ y: reduce ? 0 : copyY }} variants={container} initial="hidden" animate={ready ? "show" : "hidden"}>
           <motion.p className="eyebrow eyebrow--light hero__eyebrow" variants={fade}>
             <span className="eyebrow__dot" />
-            <span>Mannat Event Planner</span>
-            <span className="eyebrow__line" />
-            <span>Aurangabad</span>
+            {/* <span>Mannat Event &amp; Catering</span> */}
+            {/* <span className="eyebrow__line" /> */}
+            <span>CSN (Aurangabad)</span>
           </motion.p>
 
           <h1 id="hero-title" className="hero__title">
@@ -79,17 +80,18 @@ export default function Hero({ ready }: HeroProps) {
           </h1>
 
           <motion.p className="hero__lede" variants={fade}>
-            All parties &amp; events catering — from grand weddings and birthdays to intimate
-            special events. One team plans, cooks, styles and hosts, so you can simply celebrate.
+            All parties &amp; events catering — from weddings and birthdays to special functions.
+            Mannat Catering cooks fresh, sets the table and serves with warmth, so you can simply
+            enjoy your celebration.
           </motion.p>
 
           <motion.div className="hero__actions" variants={fade}>
             <a href="#visit" className="btn btn--gold">
-              <span>Plan your celebration</span>
+              <span>Get a catering quote</span>
               <ArrowUpRight />
             </a>
-            <a href="#services" className="btn btn--ghost">
-              <span>Explore our world</span>
+            <a href="#menu" className="btn btn--ghost">
+              <span>Explore the menu</span>
               <ArrowDown />
             </a>
           </motion.div>
@@ -116,8 +118,8 @@ export default function Hero({ ready }: HeroProps) {
             <div className="hero__arch">
               <motion.div className="hero__arch-inner" style={reduce ? undefined : { y: imageY, scale: imageScale }}>
                 <Image
-                  src="/images/hero-wedding.webp"
-                  alt="A candlelit wedding mandap with marigold garlands, roses and hanging fairy lights"
+                  src="/images/full-spread.webp"
+                  alt="An overhead view of a full catering table with biryani, starters, curries, breads and sweets"
                   fill
                   loading="eager"
                   fetchPriority="high"
@@ -148,13 +150,13 @@ export default function Hero({ ready }: HeroProps) {
                 <Sparkle />
               </span>
               <span className="hero__note-copy">
-                <strong>One team. Zero stress.</strong>
-                <span>Plan · Cater · Style · Host</span>
+                <strong>Catering, done with heart.</strong>
+                <span>Menu · Cooking · Service</span>
               </span>
             </motion.div>
 
             <span className="hero__side-label" aria-hidden="true">
-              Est. 2025 — Chhatrapati Sambhajinagar
+              Est. 2025 — Aurangabad
             </span>
           </div>
         </motion.div>
@@ -172,20 +174,20 @@ export default function Hero({ ready }: HeroProps) {
           </motion.div>
           <span className="fact__rule" aria-hidden="true" />
           <motion.div className="fact" variants={fade}>
-            <span className="fact__value">7 days</span>
+            <span className="fact__value">{SITE.minGuests}+</span>
             <span className="fact__label">
-              Open every day
+              Minimum guests
               <br />
-              10:30 AM – 10:30 PM
+              for Mannat Catering
             </span>
           </motion.div>
           <span className="fact__rule" aria-hidden="true" />
           <motion.div className="fact" variants={fade}>
-            <span className="fact__value">All-in-one</span>
+            <span className="fact__value">Mon–Sat</span>
             <span className="fact__label">
-              Planning, catering,
+              {SITE.hours}
               <br />
-              décor &amp; venue support
+              Closed on Friday
             </span>
           </motion.div>
         </div>

@@ -2,6 +2,7 @@
 
 import Reveal from "./ui/Reveal";
 import { ArrowUpRight, Sparkle } from "./ui/Icons";
+import { SITE } from "@/lib/site";
 
 export default function Method() {
   return (
@@ -44,8 +45,9 @@ export default function Method() {
             </div>
             <h3 className="method-step__title">Tell us your wish</h3>
             <p className="method-step__text">
-              Share your date, guest count, mood and must-haves. We listen first, then build a plan
-              around your people, your traditions and your budget.
+              Share your date, guest count and menu choices. Mannat Catering serves {SITE.minGuests}{' '}
+              guests or more, and we build the menu around your people, your traditions and your
+              budget.
             </p>
             <span className="method-step__ghost" aria-hidden="true">
               01
@@ -59,10 +61,11 @@ export default function Method() {
                 <Sparkle />
               </span>
             </div>
-            <h3 className="method-step__title">We set the stage</h3>
+            <h3 className="method-step__title">We set the table</h3>
             <p className="method-step__text">
-              Menus, florals, lights, layout and timings. One team coordinates every moving part —
-              and keeps you updated without flooding your phone.
+              From choosing dishes to planning counters, service and timings, one team coordinates
+              every part of the food and setup — and keeps you updated without flooding your
+              phone.
             </p>
             <span className="method-step__ghost" aria-hidden="true">
               02
@@ -91,10 +94,10 @@ export default function Method() {
           <div className="method__banner">
             <p>
               <span>You celebrate.</span>
-              <em>We orchestrate.</em>
+              <em>We cater.</em>
             </p>
             <a href="#visit" className="btn btn--wine">
-              <span>Start planning</span>
+              <span>Plan your menu</span>
               <ArrowUpRight />
             </a>
           </div>

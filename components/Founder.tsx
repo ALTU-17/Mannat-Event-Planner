@@ -20,7 +20,7 @@ export default function Founder() {
           <figure className="founder__frame">
             <Image
               src="/images/founder-sameer.webp"
-              alt="Syed Sameer Ali, Founder and Managing Director of Mannat Event Planner, writing at his desk below the Mannat Event & Catering wall logo"
+              alt="Syed Sameer Ali, Founder and Managing Director of Mannat Event & Catering, writing at his desk below the Mannat Event & Catering wall logo"
               fill
               sizes="(max-width: 900px) 86vw, 40vw"
               className="founder__img"
@@ -65,8 +65,9 @@ export default function Founder() {
 
           <Reveal delay={0.16}>
             <p className="founder__body">
-              Syed Sameer Ali founded Mannat Event Planner in 2025 with a simple thought: families should
-              be free to enjoy their own celebrations, not worry about them. His event journey
+              Syed Sameer Ali founded Mannat Event &amp; Catering in 2025 with a simple thought:
+              families should be free to enjoy their own celebrations, not worry about them. His
+              event and catering journey
               started earlier with hands-on experience in Hyderabad, where he learned how different
               families celebrate and what it takes to run a function smoothly. He then brought that
               experience to CSN (Aurangabad), launching Mannat with one clear promise — bring
@@ -83,7 +84,7 @@ export default function Founder() {
             <div className="founder__sign">
               <span className="founder__sign-name">Syed Sameer Ali</span>
               <span className="founder__sign-role">
-                Mannat Event Planner · CSN (Aurangabad)
+                Mannat Event &amp; Catering · CSN (Aurangabad)
               </span>
             </div>
           </Reveal>
