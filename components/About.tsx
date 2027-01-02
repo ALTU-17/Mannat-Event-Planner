@@ -96,9 +96,11 @@ export default function About() {
             <p className="about__body">
               From starters and biryani to slow-cooked gravies, tandoori breads, chutneys and
               sweets, our kitchen builds the menu around your guests, your occasion and your
-              budget. Launched in 2025, Mannat Catering serves gatherings of {SITE.minGuests}{" "}
-              guests or more across Aurangabad, Maharashtra. We also help with venue, décor and
-              event support when you need it.
+              budget. Behind the kitchen is our founder, Syed Sameer Ali, with 15+ years of
+              experience across India — from Hyderabad and Mumbai to Pune, Delhi and Jaipur. He
+              brought that experience to Aurangabad, and Mannat Catering launched in 2025 to serve
+              gatherings of {SITE.minGuests} guests or more across Aurangabad, Maharashtra. We also
+              help with venue, décor and event support when you need it.
             </p>
           </Reveal>
 
@@ -110,6 +112,10 @@ export default function About() {
                   <span>{pillar}</span>
                 </li>
               ))}
+              <li>
+                <Sparkle />
+                <span>15+ yrs experience across India</span>
+              </li>
             </ul>
           </Reveal>
 
