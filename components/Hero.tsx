@@ -155,6 +155,19 @@ export default function Hero({ ready }: HeroProps) {
               </span>
             </motion.div>
 
+            <motion.div
+              className="hero__exp"
+              initial={{ opacity: 0, y: reduce ? 0 : 26 }}
+              animate={ready ? { opacity: 1, y: 0 } : { opacity: 0, y: 26 }}
+              transition={{ duration: reduce ? 0.4 : 0.9, delay: reduce ? 0 : 1.15, ease: EASE }}
+            >
+              <span className="hero__exp-value">15+</span>
+              <span className="hero__exp-copy">
+                <strong>Yrs experience</strong>
+                <span>Across India</span>
+              </span>
+            </motion.div>
+
             <span className="hero__side-label" aria-hidden="true">
               Est. 2025 — Aurangabad
             </span>
@@ -164,6 +177,15 @@ export default function Hero({ ready }: HeroProps) {
 
       <motion.div className="container hero__foot" variants={container} initial="hidden" animate={ready ? "show" : "hidden"}>
         <div className="hero__facts">
+          <motion.div className="fact" variants={fade}>
+            <span className="fact__value">15+</span>
+            <span className="fact__label">
+              Years of experience
+              <br />
+              across India
+            </span>
+          </motion.div>
+          <span className="fact__rule" aria-hidden="true" />
           <motion.div className="fact" variants={fade}>
             <span className="fact__value">2025</span>
             <span className="fact__label">

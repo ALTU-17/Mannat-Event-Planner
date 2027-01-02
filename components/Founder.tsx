@@ -20,7 +20,7 @@ export default function Founder() {
           <figure className="founder__frame">
             <Image
               src="/images/founder-sameer.webp"
-              alt="Syed Sameer Ali, Founder and Managing Director of Mannat Event & Catering, writing at his desk below the Mannat Event & Catering wall logo"
+              alt="Syed Sameer Ali, Founder and Managing Director of Mannat Event & Catering with 15+ years of experience, writing at his desk below the Mannat Event & Catering wall logo"
               fill
               sizes="(max-width: 900px) 86vw, 40vw"
               className="founder__img"
@@ -47,7 +47,10 @@ export default function Founder() {
           </Reveal>
 
           <Reveal delay={0.05}>
-            <p className="founder__role">Founder &amp; Managing Director</p>
+            <div className="founder__badges">
+              <p className="founder__role">Founder &amp; Managing Director</p>
+              <p className="founder__exp">15+ yrs exp</p>
+            </div>
           </Reveal>
 
           <Reveal delay={0.08}>
@@ -68,9 +71,11 @@ export default function Founder() {
               Syed Sameer Ali founded Mannat Event &amp; Catering in 2025 with a simple thought:
               families should be free to enjoy their own celebrations, not worry about them. His
               event and catering journey
-              started earlier with hands-on experience in Hyderabad, where he learned how different
-              families celebrate and what it takes to run a function smoothly. He then brought that
-              experience to CSN (Aurangabad), launching Mannat with one clear promise — bring
+              started more than 15 years ago. Across cities all over India — including Hyderabad,
+              Mumbai, Pune, Delhi, Jaipur, Lucknow and Nagpur — he has worked on hundreds of
+              functions, from small family gatherings to big weddings. In every city he learned how
+              different families celebrate and what it takes to run a function smoothly. He then
+              brought that experience to CSN (Aurangabad), launching Mannat with one clear promise — bring
               planning, cooking, décor and hospitality under one roof, and treat every function as
               if it were a celebration at home. From weddings and birthdays to intimate special
               events, he stays close to the details that matter: the flavour of the food, the
@@ -84,7 +89,7 @@ export default function Founder() {
             <div className="founder__sign">
               <span className="founder__sign-name">Syed Sameer Ali</span>
               <span className="founder__sign-role">
-                Mannat Event &amp; Catering · CSN (Aurangabad)
+                Mannat Event &amp; Catering · CSN (Aurangabad) · 15+ yrs exp
               </span>
             </div>
           </Reveal>
